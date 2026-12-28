@@ -1,102 +1,22 @@
-# Personal Portfolio Website
+# Razwan Zahid — Modern React Portfolio
 
-A modern and responsive personal portfolio website built with React.js to showcase my technical skills, professional experience, projects, and contact information.
+A responsive portfolio built with React, Vite, Framer Motion and Lucide icons.
 
-## Live Demo
+## Run locally
+1. Install Node.js (LTS).
+2. Open this folder in VS Code.
+3. Run `npm install`.
+4. Run `npm run dev`.
+5. Open the local URL printed by Vite.
 
-View My Portfolio
-(https://razwan-zahid-portfolio.netlify.app/)
+## Personalize before publishing
+Open `src/data.js` and update:
+- `email` with your real email address.
+- `linkedin`, `github`, and `whatsapp` with your actual profile URLs.
+- `resume` if your CV uses a different filename.
 
-## About
+To enable the resume button, place your CV at `public/resume.pdf`.
+The contact form opens the visitor's email application (mailto); it does not send messages through a server. For direct website submissions, connect a form service or backend.
 
-I am a Front-End Web Developer passionate about creating responsive, user-friendly, and visually appealing websites.
-
-This portfolio highlights my technical skills, professional experience, educational background, and development projects.
-
-## Technologies Used
-
-- React.js
-- JavaScript
-- HTML5
-- CSS3
-- Framer Motion
-- Lucide React
-
-## Features
-
-- Modern and clean user interface
-- Fully responsive design
-- Smooth animations and transitions
-- Skills and technologies showcase
-- Professional experience section
-- Featured projects
-- Downloadable resume
-- Contact form
-- Social media links
-- Mobile-friendly navigation
-
-## Skills
-
-- React.js
-- JavaScript
-- HTML5 and CSS3
-- Python
-- Java
-- C and C++
-- PHP
-- MongoDB
-- MySQL
-- MATLAB
-- Git and GitHub
-- AI Development Tools
-
-## Installation and Setup
-
-Follow these steps to run the project locally.
-
-### Prerequisites
-
-- Node.js
-- npm
-- Git
-
-### Steps
-
-**1. Clone the repository**
-
-```bash
-git clone https://github.com/Razwan710/portfolio.git
-```
-
-**2. Navigate to the project directory**
-
-```bash
-cd portfolio
-```
-
-**3. Install dependencies**
-
-```bash
-npm install
-```
-
-**4. Start the development server**
-
-```bash
-npm run dev
-```
-
-**5. Open your browser**
-
-Visit the local URL provided by Vite to view the portfolio.
-
-## Contact
-
-**Razwan Zahid**
-
-- GitHub: [Razwan710](https://github.com/Razwan710)
-- Email: rizwanzahid304@gmail.com
-
-## License
-
-This project is available for personal and educational use.
+## Deploy to Netlify
+Run `npm run build`. Set the Netlify build command to `npm run build` and publish directory to `dist`.
