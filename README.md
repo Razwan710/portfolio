@@ -4,7 +4,8 @@ A modern and responsive personal portfolio website built with React.js to showca
 
 ## Live Demo
 
-[[View My Portfolio]](https://razwan-zahid-portfolio.netlify.app/)
+View My Portfolio
+(https://razwan-zahid-portfolio.netlify.app/)
 
 ## About
 
